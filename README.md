@@ -1,28 +1,57 @@
 # 디지털 바이오헬스 실습 자료
 
-김영희 강사의 디지털 바이오헬스 수업에서 쓰는 학생용 노트북과 자료입니다. 날짜마다 폴더가 하나씩 추가됩니다.
+김영희 강사의 디지털 바이오헬스 수업에서 쓰는 학생용 노트북과 자료입니다. 자세한 설명은 수업용 노션 페이지에 있습니다.
 
-| 폴더 | 내용 |
+| 날짜 | 폴더 | 내용 |
+| --- | --- | --- |
+| 수업 전 | `0000_Path` | 경로(path) 다루기 |
+| 12월 21일 | `1221_Pandas_student` | 판다스 |
+| 12월 22일 | `1222_NumPy_student` | 넘파이 |
+| 12월 23~24일 | `1223_Cleaning_student` | 데이터 정제 |
+| 12월 28일 | `1228_Visualization_student` | 시각화 |
+
+22일부터의 자료는 수업 전에 새로 고쳐 올립니다.
+
+## 방법 1. 구글 Colab에서 열기 (설치 없음)
+
+| 날짜 | 바로 열기 |
 | --- | --- |
-| `0000_Path` | 경로(path) 다루기 |
-| `1221_NumPy_student` | NumPy |
-| `1222_Pandas_student` | Pandas |
-| `1223_Cleaning_student` | 결측치와 이상치 |
-| `1224_Visualization_student` | 탐색적 분석과 시각화 |
+| 12월 21일 판다스 | [Colab에서 열기](https://colab.research.google.com/github/vivace-ai/biohealth/blob/main/1221_Pandas_student/pandas_colab.ipynb) |
 
-## 처음 받을 때
+열린 다음 **파일 → 드라이브에 사본 저장**을 눌러야 내 답이 저장됩니다.
+
+## 방법 2. VS Code에서 열기
+
+날짜 폴더 안의 노트북은 앞의 두 자리가 교시입니다. `data`와 `images` 폴더를 함께 써야 하므로 폴더째 받습니다.
+
+**macOS**: `터미널`
 
 ```bash
-cd ~
-git clone https://github.com/vivace-ai/biohealth.git
+cd ~                                                      # 내 사용자 폴더로 간다
+git clone https://github.com/vivace-ai/biohealth.git      # 처음 한 번만
+```
+
+**Windows**: `PowerShell` 또는 `Git Bash`
+
+```powershell
+cd ~                                                      # 내 사용자 폴더로 간다
+git clone https://github.com/vivace-ai/biohealth.git      # 처음 한 번만
 ```
 
 ## 새 자료를 받을 때
 
-`biohealth` 폴더에서 실행합니다.
+**macOS**
 
 ```bash
-git pull
+cd ~/biohealth                                            # 수업 폴더로 간다
+git pull                                                  # 새로 올라온 것만 받는다
 ```
 
-자세한 순서와 설명은 수업용 노션 페이지를 봅니다. `data` 폴더의 자료는 대부분 수업용으로 만든 가상 자료입니다.
+**Windows**
+
+```powershell
+cd ~/biohealth                                            # 수업 폴더로 간다
+git pull                                                  # 새로 올라온 것만 받는다
+```
+
+`data` 폴더의 자료는 대부분 수업용으로 만든 가상 자료입니다.
