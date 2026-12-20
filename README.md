@@ -7,10 +7,11 @@
 | 수업 전 | `0000_Path` | 경로(path) 다루기 |
 | 12월 21일 | `1221_Pandas_student` | 판다스 |
 | 12월 22일 | `1222_NumPy_student` | 넘파이 |
-| 12월 23~24일 | `1223_Cleaning_student` | 데이터 정제 |
+| 12월 23일 | `1223_Missing_student` | 데이터 정제 ① 결측 |
+| 12월 24일 | `1224_Outliers_student` | 데이터 정제 ② 이상치와 규칙 |
 | 12월 28일 | `1228_Visualization_student` | 시각화 |
 
-23일부터의 자료는 수업 전에 새로 고쳐 올립니다.
+24일부터의 자료는 수업 전에 새로 고쳐 올립니다.
 
 ## 방법 1. 구글 Colab에서 열기 (설치 없음)
 
@@ -18,6 +19,7 @@
 | --- | --- |
 | 12월 21일 판다스 | [Colab에서 열기](https://colab.research.google.com/github/vivace-ai/biohealth/blob/main/1221_Pandas_student/pandas_colab.ipynb) |
 | 12월 22일 넘파이 | [Colab에서 열기](https://colab.research.google.com/github/vivace-ai/biohealth/blob/main/1222_NumPy_student/numpy_colab.ipynb) |
+| 12월 23일 데이터 정제 ① 결측 | [Colab에서 열기](https://colab.research.google.com/github/vivace-ai/biohealth/blob/main/1223_Missing_student/missing_colab.ipynb) |
 
 열린 다음 **파일 → 드라이브에 사본 저장**을 눌러야 내 답이 저장됩니다.
 
