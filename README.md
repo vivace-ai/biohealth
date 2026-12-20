@@ -10,8 +10,9 @@
 | 12월 23일 | `1223_Missing_student` | 데이터 정제 ① 결측 |
 | 12월 24일 | `1224_Outliers_student` | 데이터 정제 ② 이상치와 규칙 |
 | 12월 28일 | `1228_Visualization_student` | 시각화 |
+| 12월 29일 | `1229_Collection_student` | 데이터 수집 |
 
-29일부터의 자료는 수업 전에 올립니다.
+30일부터의 자료는 수업 전에 올립니다.
 
 ## 방법 1. 구글 Colab에서 열기 (설치 없음)
 
@@ -22,6 +23,7 @@
 | 12월 23일 데이터 정제 ① 결측 | [Colab에서 열기](https://colab.research.google.com/github/vivace-ai/biohealth/blob/main/1223_Missing_student/missing_colab.ipynb) |
 | 12월 24일 데이터 정제 ② 이상치와 규칙 | [Colab에서 열기](https://colab.research.google.com/github/vivace-ai/biohealth/blob/main/1224_Outliers_student/outliers_colab.ipynb) |
 | 12월 28일 시각화 | [Colab에서 열기](https://colab.research.google.com/github/vivace-ai/biohealth/blob/main/1228_Visualization_student/visualization_colab.ipynb) |
+| 12월 29일 데이터 수집 | [Colab에서 열기](https://colab.research.google.com/github/vivace-ai/biohealth/blob/main/1229_Collection_student/collection_colab.ipynb) |
 
 열린 다음 **파일 → 드라이브에 사본 저장**을 눌러야 내 답이 저장됩니다.
 
@@ -59,4 +61,4 @@ cd ~/biohealth                                            # 수업 폴더로 간
 git pull                                                  # 새로 올라온 것만 받는다
 ```
 
-`data` 폴더의 자료는 대부분 수업용으로 만든 가상 자료입니다. 12월 28일 폴더의 나눔고딕 글꼴은 SIL Open Font License를 따르며, 사용 조건은 함께 들어 있는 `NanumGothic_LICENSE.txt`에 있습니다.
+`data` 폴더의 자료는 대부분 수업용으로 만든 가상 자료입니다. 12월 28일과 29일 폴더의 나눔고딕 글꼴은 SIL Open Font License를 따르며, 사용 조건은 함께 들어 있는 `NanumGothic_LICENSE.txt`에 있습니다.
